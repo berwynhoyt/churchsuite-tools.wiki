@@ -2,7 +2,7 @@ _"They urgently pleaded with us for the privilege of sharing in this service to 
 
 Here is a public wiki listing third-party tools for ChurchSuite. Please add your own, categorised as well as you can, and I ([@berwynhoyt](https://github.com/berwynhoyt)) will maintain the page as long as this is feasible (I may re-organise things as I see fit). Please try to keep the items to one line, and in the same format: `Name - description (Platform)`
 
-### Church Service Plan tools
+### Church service-plan tools
 * [DocExport](https://github.com/berwynhoyt/churchsuite-tools#churchsuite-tools) - export beautiful service plans as Word documents: [sample](https://github.com/berwynhoyt/churchsuite/raw/refs/heads/master/example/2026-04-05_9am_Morning_Service_(draft).docx) or [try it yourself](https://serviceplans.ts.r.appspot.com/) (Python or web app).
 * [PlanViewer](https://hussra.github.io/churchsuite-plan-viewer/?fbclid=IwY2xjawRzcKBleHRuA2FlbQIxMABicmlkETFVNFZVdzFUa1hGVnIxYXpIc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHtdCmh67iN7vJfclDSPF7PEB4esHEgx4PGz_0ldrLm5blvnYr-y3V-XMUY1o_aem_FHV8m95AZuuu-_yiLjVOwQ) - view and print service plans with custom layouts (Windows).
 
